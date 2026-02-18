@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ice Delight </title>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer" />
+      <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+<header>
+        <div class="header-container">
+
+            <!--logo and name-->
+           <a href="index.html">
+             <div class="logo-name-container">
+                <div class="logo">
+                    <img src="images\ice26.jfif" alt="">
+                </div>
+                <div class="name">
+                    <h1>ICE CREAM</h1>
+                <h1>DELIGHTS</h1>
+                </div>
+            </div>
+           </a>
+
+            <div class="links-button-cart-container">
+
+                <!--links-->
+                <div class="links-container">
+                    <button id="link-button"><i class="fa-solid fa-bars"></i></button>
+                    <div class="links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="order.html">Order</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                </div>
+                <!--search input box-->
+                <div class="search-container">
+                    <button id="search-button"><i class="fa-solid fa-search"></i></button>
+                    <div class="search">
+                    <input type="search" name="" id="" placeholder="Search favorite ice cream..">
+                </div>
+                </div>
+
+                <!--buttons-->
+                <div class="header-buttons">
+                   <div class="love-container">
+                     <button type="button"><i class="fa-solid fa-heart"></i></button>
+                     <span>0</span>
+                   </div>
+                   <div class="cart-container">
+                     <button type="button"><i class="fa-solid fa-shopping-cart"></i></button>
+                     <span>0</span>
+                   </div>
+                   <div class="account">
+                     <button type="button" id="account-btn"><i class="fa-solid fa-user"></i></button>
+                     <div class="login-signup">
+                        <a href="">Singin</a>
+                         <a href="">Singup</a>
+                     </div>
+                   </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="heroImage">
+            <img src="images/ice49.jfif" alt="" class="image active">
+            <img src="images/ice18.jfif" alt="" class="image">
+            <img src="images/ice57.jfif" alt="" class="image">
+            <img src="images/ice41.jfif" alt="" class="image">
+        </div>
+        <div class="hero-content">
+            <h1>Order with us</h1>
+            <div class="hero-links">
+                <a href="shop.html">Shop Now</a>
+                <a href="order.html">Order Now</a>
+            </div>
+        </div>
+    </div>
+
+
+     <!-- Booking Form -->
+  <section class="booking-wrapper">
+    <aside class="booking-aside">
+      <h2>Why book with us?</h2>
+      <ul>
+        <li><i class="fa-solid fa-badge-check"></i> Premium quality products</li>
+        <li><i class="fa-solid fa-truck"></i> Fast delivery options</li>
+        <li><i class="fa-solid fa-couch"></i> Expert setup available</li>
+        <li><i class="fa-solid fa-shield"></i> Warranty & aftercare</li>
+      </ul>
+      <div class="aside-card">
+        <i class="fa-solid fa-phone"></i>
+        <div>
+          <strong>Need help?</strong>
+          <p>Call us: +254 706 145 498</p>
+        </div>
+      </div>
+    </aside>
+
+    <form id="booking-form" class="booking-form" novalidate>
+      <div class="form-head">
+        <h2>Booking Details</h2>
+        <p>Fill in your details and we’ll take it from there.</p>
+      </div>
+
+      <div class="grid">
+        <div class="field">
+          <label for="fullName">Full Name</label>
+          <input id="fullName" name="fullName" type="text" placeholder="John Doe" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="+254 700 000 000" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label for="category">Category</label>
+          <select id="category" name="category" required>
+            <option value="" disabled selected>Select a category</option>
+            <option value="Sundaes">Sundaes</option>
+            <option value="Ice cream cone">Ice cream cone</option>
+            <option value="Milk shake">Milk shake</option>
+            <option value="Seasonal flavour">Seasonal flavour</option>
+            <option value="Salted caramel">Salted caramel</option>
+            <option value="Cappuccino">Cappuccino</option>
+            <option value="Mixed berry">Mixed berry</option>
+            <option value="Chocolate ice">Chocolate ice</option>
+            <option value="Creamy vanilla">Creamy vanilla</option>
+            <option value="Vegan delight">Vegan delight</option>
+            <option value="Chocolate supreme">Chocolate supreme</option>
+            <option value="Mango">Mango</option>
+            <option value="Strawberry ice cream">Strawberry ice cream</option>
+            <option value="Lingoberry ice cream">Lingoberry ice cream</option>
+            <option value="Strawberry ice cream">Strawberry ice cream</option>
+            <option value="Blend ice cream">Blend ice cream</option>
+            <option value="Chocolate ice cream">Chocolate ice cream</option>
+            <option value="Mega ice cream">Mega ice cream</option>
+          </select>
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label for="product">Product (optional)</label>
+          <input id="product" name="product" type="text" placeholder="e.g., Chocolate ice cream" />
+        </div>
+
+        <div class="field">
+          <label for="quantity">Quantity</label>
+          <input id="quantity" name="quantity" type="number" min="1" step="1" value="1" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label for="date">Preferred Date</label>
+          <input id="date" name="date" type="date" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label for="time">Preferred Time</label>
+          <input id="time" name="time" type="time" />
+        </div>
+
+        <div class="field wide">
+          <label for="address">Delivery Address</label>
+          <textarea id="address" name="address" rows="3" placeholder="Street, house number, apartment, etc." required></textarea>
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label for="city">City</label>
+          <input id="city" name="city" type="text" placeholder="Nairobi" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="field wide">
+          <label for="notes">Additional Notes (optional)</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Any special instructions"></textarea>
+        </div>
+
+        <div class="field">
+          <label>Preferred Contact</label>
+          <div class="radio-group">
+            <label><input type="radio" name="contactMethod" value="Phone" checked /> Phone</label>
+            <label><input type="radio" name="contactMethod" value="Email" /> Email</label>
+            <label><input type="radio" name="contactMethod" value="WhatsApp" /> WhatsApp</label>
+          </div>
+        </div>
+
+        <div class="field wide terms">
+          <label>
+            <input type="checkbox" id="agree" required /> I agree to the terms and privacy policy
+          </label>
+          <small class="error"></small>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="primary">Confirm Booking</button>
+        <a class="secondary" href="shop.html">Continue Shopping</a>
+      </div>
+
+      <div id="booking-success" class="success hidden">
+        <i class="fa-solid fa-circle-check"></i>
+        <h3>Booking received</h3>
+        <p>Thank you! We will contact you shortly to confirm your order.</p>
+        <a href="index.html" class="go-home">Go Home</a>
+      </div>
+    </form>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+         
+        <div class="footer-logo">
+
+            <div class="footer-image-name">
+                <div class="footer-logo-image">
+                <img src="images/ice31.jfif" alt="">
+            </div>
+            <div class="footer-name">
+                <h1>Ice Cream</h1>
+            <h1>Delight</h1>
+            </div>
+            </div>
+
+            <p>
+                Get started with ice cream delight to get your latest tasty ice cream at an affordable price.
+            </p>
+            <div class="footer-social-links">
+                <a href=""><i class="fa-brands fa-facebook"></i></a>
+               <a href=""> <i class="fa-brands fa-tiktok"></i></a>
+               <a href=""> <i class="fa-brands fa-twitter"></i></a>
+              <a href=""><i class="fa-brands fa-youtube"></i></a>
+               <a href="mailto:royferdinard8@gmail.com?subject=Hello&body=You%20want%20to%20shop%20with%20us"><i class="fa-solid fa-envelope"></i></a>
+                <a href="tel:254706145498"><i class="fa-solid fa-phone"></i></a>
+            </div>
+        </div>
+
+        <div class="quickLinks">
+            <h1>Quick Links</h1>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="order.html">Order</a>
+                    <a href="contact.html">Contact</a>
+            </div>
+        </div>
+
+
+        <div class="footer-categories">
+            <h1>Ice Cream Categories</h1>
+
+            <div class="footer-category">
+                <a href="shop.html">Sundaes</a>
+                <a href="shop.html">Ice cream cone</a> 
+                <a href="shop.html">Milk shake</a>
+                <a href="shop.html">Seasonal flavour</a>
+                <a href="shop.html">Salted caramel</a>
+                <a href="shop.html">Cappuccino</a>
+                <a href="shop.html">Mixed berry</a>
+                <a href="shop.html">Chocolate ice</a>
+                <a href="shop.html">Creamy vanilla</a>
+                <a href="shop.html">Vegan delight</a>
+                <a href="shop.html">Chocolate supreme</a>
+                <a href="shop.html">Mango</a>
+            </div>
+        </div>
+
+        <div class="footer-hot-categories">
+            <h1>Hot categories</h1>
+            <div class="footer-hot-category">
+                <a href="shop.html">Strawberry ice cream</a>
+                <a href="shop.html">Lingoberry ice cream</a>
+                <a href="shop.html">Strawberry ice cream</a>
+                <a href="shop.html">Blend ice cream</a>
+                <a href="shop.html">Chocolate ice cream</a>
+                <a href="shop.html">Mega ice cream</a>
+            </div>
+        </div>
+    </div>
+    <p class="copy">&copy;2026 ice cream delight. All reserve</p>
+</footer>
+
+
+    <script src="contact.js"></script>
+
+</body>
+</html>
